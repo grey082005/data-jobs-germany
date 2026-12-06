@@ -6,7 +6,7 @@ How it works, in plain words:
 2. Pick 25 English and 25 German ads at random. A fixed "seed" makes the pick repeatable,
    so anyone running this on the same file gets the same 50 ads.
 3. Write labelling/label_tool.html: a page you open in your browser. It shows one ad at a time
-   with a tick box per skill. Your ticks are the "ground truth" that the rules (and later an AI)
+   with a tick box per skill. Your ticks are the "ground truth" that the rules (and any other method)
    are scored against.
 4. When you're done, the page downloads labels.csv. Put it in the labelling folder.
 

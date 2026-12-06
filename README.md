@@ -66,7 +66,7 @@ Adzuna API ─────┘            (de / en)    and level       └─> hi
 - [x] Dashboard generated from the data, published with GitHub Pages
 - [x] Tests for the text rules
 - [ ] Trends over time once there are 4+ weekly snapshots
-- [ ] LLM skill extraction, evaluated against the rules on 50 hand-labelled postings (precision, recall, F1)
+- [ ] Compare a second extraction method with the rules on 50 hand-labelled postings (precision, recall, F1)
 - [ ] Model which factors predict entry-level access and visa sponsorship
 - [ ] Skill-gap tool: compare a CV with current demand
 

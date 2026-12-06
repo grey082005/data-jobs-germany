@@ -13,7 +13,7 @@ How it works, in plain words:
    - precision = TP / (TP + FP): when the rules say "yes", how often are they right?
    - recall    = TP / (TP + FN): of all real mentions, how many did the rules find?
    - F1        = the balance of the two (harmonic mean), one number per skill
-5. If labelling/predictions_<name>.csv files exist (for example from an AI model),
+5. If labelling/predictions_<name>.csv files exist (for example from a second extraction method),
    score those too, so all methods are compared on exactly the same ads.
 6. Save the scores to labelling/scores.csv and every disagreement, with the sentence
    that caused it, to labelling/disagreements.csv.
